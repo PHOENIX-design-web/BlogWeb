@@ -1,0 +1,11 @@
+﻿@model PostMv
+@{
+    ViewData["Title"] = "Delete Post";
+}
+<h2> @ViewData["Title"]</h2>
+<h4>Do You Want to Delete This Post </h4>
+<form asp-controller="Post" asp-action="DeleteConfirm" asp-route-id="@Model.PostId" method="post">
+    <button type="submit" class="btn btn-danger mt-2">Submit</button>
+
+    <a asp-action="Index" asp-controller="Post" class="btn btn-secondary">Cancel</a>
+</form>
